@@ -1,0 +1,16 @@
+{
+  "condition": "cloudy",
+  "label": "Overcast",
+  "cloud": 1,
+  "precip": 0,
+  "wind": 6.6,
+  "temp": 11.9,
+  "phase": "night",
+  "arc": 0.3778280542986425,
+  "moon": 0.35203199793284057,
+  "clock": "23:11",
+  "sunrise": "08:21",
+  "sunset": "17:37",
+  "observed": "2026-12-19T23:00",
+  "generated": "2026-12-19T20:11:48.364Z"
+}
