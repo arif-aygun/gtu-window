@@ -1,0 +1,16 @@
+{
+  "condition": "rain",
+  "label": "Rain",
+  "cloud": 1,
+  "precip": 0.35,
+  "wind": 18.3,
+  "temp": 8.1,
+  "phase": "dusk",
+  "arc": 0.03615819209039548,
+  "moon": 0.5820314603206498,
+  "clock": "18:12",
+  "sunrise": "08:25",
+  "sunset": "17:40",
+  "observed": "2026-12-26T18:00",
+  "generated": "2026-12-26T15:12:18.866Z"
+}
